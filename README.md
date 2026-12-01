@@ -1,5 +1,7 @@
 # Secure cooperative relaying: a reproducible secrecy benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710614.svg)](https://doi.org/10.5281/zenodo.24710614)
+
 Code and data for
 
 > M. A. Salem, H. T. M. Duhair, M. Mat Ibrahim, K. Alsaih, A. M. A. A. Elngar,
@@ -11,7 +13,7 @@ of the article (Figs. 4–10 and 12, Tables 4 and 5); `make_figures.py` also dra
 schematic Figs. 1–3 and 11.
 
 Repository: https://github.com/EngHatem97/secure-relaying-benchmark  
-Archived version: Zenodo, doi: 10.5281/zenodo.XXXXXXX (assigned at the first release).
+Archived version: Zenodo, doi: [10.5281/zenodo.24710614](https://doi.org/10.5281/zenodo.24710614)
 
 ## Requirements
 
