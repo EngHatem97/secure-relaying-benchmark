@@ -1,0 +1,15 @@
+{
+  "title": "Secure cooperative relaying: a reproducible secrecy benchmark",
+  "upload_type": "software",
+  "description": "Python code and data that reproduce the secrecy benchmark (five amplify-and-forward relaying architectures, adaptive destination-assisted jamming, per-frame energy normalization, outdated relay CSI, and validation against closed-form and exact semi-analytical results) of the article 'Secure Cooperative Relaying for 5G and Beyond: A Reproducible Secrecy Benchmark and Recent Advances', submitted to Computer Networks.",
+  "creators": [
+    {"name": "Salem, Mohammed Ahmed", "affiliation": "Universiti Teknikal Malaysia Melaka (UTeM)"},
+    {"name": "Duhair, Hatem T. M.", "affiliation": "Universiti Teknikal Malaysia Melaka (UTeM)"},
+    {"name": "Mat Ibrahim, Masrulizam", "affiliation": "Universiti Teknikal Malaysia Melaka (UTeM)"},
+    {"name": "Alsaih, Khaled", "affiliation": "Universiti Teknikal Malaysia Melaka (UTeM)"},
+    {"name": "Elngar, Ahmed M. A. A.", "affiliation": "Multimedia University"}
+  ],
+  "license": "MIT",
+  "keywords": ["physical-layer security", "cooperative relaying", "amplify-and-forward", "jamming", "full duplex", "relay selection", "5G"],
+  "access_right": "open"
+}

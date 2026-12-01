@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this archived software record."
+title: "Secure cooperative relaying: a reproducible secrecy benchmark"
+type: software
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/EngHatem97/secure-relaying-benchmark"
+doi: "10.5281/zenodo.XXXXXXX"
+authors:
+  - family-names: Salem
+    given-names: Mohammed Ahmed
+    affiliation: "Universiti Teknikal Malaysia Melaka (UTeM)"
+  - family-names: Duhair
+    given-names: Hatem T. M.
+    affiliation: "Universiti Teknikal Malaysia Melaka (UTeM)"
+  - family-names: Mat Ibrahim
+    given-names: Masrulizam
+    affiliation: "Universiti Teknikal Malaysia Melaka (UTeM)"
+  - family-names: Alsaih
+    given-names: Khaled
+    affiliation: "Universiti Teknikal Malaysia Melaka (UTeM)"
+  - family-names: Elngar
+    given-names: Ahmed M. A. A.
+    affiliation: "Multimedia University"
+keywords:
+  - physical-layer security
+  - cooperative relaying
+  - amplify-and-forward
+  - destination-assisted jamming
+  - full-duplex relaying
+  - relay selection
